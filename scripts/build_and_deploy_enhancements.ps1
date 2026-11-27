@@ -1,5 +1,16 @@
 $ErrorActionPreference = "Stop"
 
+Write-Host "=== Step 0: Syncing workspace source to temp build dir ==="
+$wsHyfit = "d:\REMOTE MOBLIE\hryfine_src\smali_classes5\com\lianhezhuli\hyfit"
+$tmpHyfit = "C:\Users\Admin\AppData\Local\Temp\hryfine_src\smali_classes5\com\lianhezhuli\hyfit"
+if (Test-Path $wsHyfit) {
+    robocopy $wsHyfit $tmpHyfit /MIR /MT:8 /NFL /NDL /NJH /NJS | Out-Null
+    if ($LASTEXITCODE -ge 8) {
+        Write-Error "Robocopy sync failed with code $LASTEXITCODE"
+        exit 1
+    }
+}
+
 Write-Host "=== Step 1: Building with apktool ==="
 $srcDir = "C:\Users\Admin\AppData\Local\Temp\hryfine_src"
 $tempApk = "C:\Users\Admin\AppData\Local\Temp\hryfine_temp.apk"

@@ -2979,6 +2979,8 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/RelativeLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    invoke-static {p0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleDeviceSettingScreen(Landroid/app/Activity;)V
+
     return-void
 .end method
 

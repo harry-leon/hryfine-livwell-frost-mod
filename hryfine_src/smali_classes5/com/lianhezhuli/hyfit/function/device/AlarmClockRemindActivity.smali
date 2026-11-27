@@ -224,6 +224,8 @@
 
     iput-object v0, p0, Lcom/lianhezhuli/hyfit/function/device/AlarmClockRemindActivity;->rv_alarm_remind_list:Landroidx/recyclerview/widget/RecyclerView;
 
+    invoke-static {p0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleAlarmClockScreen(Landroid/app/Activity;)V
+
     return-void
 .end method
 
