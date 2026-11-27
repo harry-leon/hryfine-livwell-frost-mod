@@ -1,0 +1,178 @@
+.class Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;
+.super Ljava/lang/Object;
+.source "TransferImage.java"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->startApartTrans()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+
+# direct methods
+.method constructor <init>(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)V
+    .locals 0
+
+    .line 386
+    iput-object p1, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public declared-synchronized onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 2
+
+    monitor-enter p0
+
+    .line 389
+    :try_start_0
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->access$300(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;->rect:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;
+
+    const-string v1, "left"
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iput v1, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;->left:F
+
+    .line 390
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->access$300(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;->rect:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;
+
+    const-string/jumbo v1, "top"
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iput v1, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;->top:F
+
+    .line 391
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->access$300(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;->rect:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;
+
+    const-string/jumbo v1, "width"
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iput v1, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;->width:F
+
+    .line 392
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->access$300(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;->rect:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;
+
+    const-string v1, "height"
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iput v1, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$LocationSizeF;->height:F
+
+    .line 393
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->access$300(Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;)Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;
+
+    move-result-object v0
+
+    const-string v1, "scale"
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    iput p1, v0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$Transfrom;->scale:F
+
+    .line 394
+    iget-object p1, p0, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage$2;->this$0:Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;
+
+    invoke-virtual {p1}, Lcom/lianhezhuli/hyfit/function/camera/imagePreview/view/image/TransferImage;->invalidate()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 395
+    monitor-exit p0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p1
+.end method

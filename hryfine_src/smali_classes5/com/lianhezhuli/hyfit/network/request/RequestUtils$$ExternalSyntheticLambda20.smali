@@ -1,0 +1,38 @@
+.class public final synthetic Lcom/lianhezhuli/hyfit/network/request/RequestUtils$$ExternalSyntheticLambda20;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lio/reactivex/functions/Consumer;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/lianhezhuli/hyfit/network/request/listener/DownloadListener;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/lianhezhuli/hyfit/network/request/listener/DownloadListener;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/lianhezhuli/hyfit/network/request/RequestUtils$$ExternalSyntheticLambda20;->f$0:Lcom/lianhezhuli/hyfit/network/request/listener/DownloadListener;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/network/request/RequestUtils$$ExternalSyntheticLambda20;->f$0:Lcom/lianhezhuli/hyfit/network/request/listener/DownloadListener;
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-static {v0, p1}, Lcom/lianhezhuli/hyfit/network/request/RequestUtils;->lambda$download$31(Lcom/lianhezhuli/hyfit/network/request/listener/DownloadListener;Ljava/lang/Integer;)V
+
+    return-void
+.end method

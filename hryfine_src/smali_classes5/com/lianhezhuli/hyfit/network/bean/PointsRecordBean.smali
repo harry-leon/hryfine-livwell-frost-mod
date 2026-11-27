@@ -1,0 +1,170 @@
+.class public Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;
+.super Ljava/lang/Object;
+.source "PointsRecordBean.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean$DataDTO;
+    }
+.end annotation
+
+
+# instance fields
+.field private currentPage:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "current_page"
+    .end annotation
+.end field
+
+.field private data:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "data"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean$DataDTO;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private lastPage:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "last_page"
+    .end annotation
+.end field
+
+.field private perPage:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "per_page"
+    .end annotation
+.end field
+
+.field private total:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "total"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getCurrentPage()I
+    .locals 1
+
+    .line 45
+    iget v0, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->currentPage:I
+
+    return v0
+.end method
+
+.method public getData()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean$DataDTO;",
+            ">;"
+        }
+    .end annotation
+
+    .line 61
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->data:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public getLastPage()I
+    .locals 1
+
+    .line 53
+    iget v0, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->lastPage:I
+
+    return v0
+.end method
+
+.method public getPerPage()I
+    .locals 1
+
+    .line 37
+    iget v0, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->perPage:I
+
+    return v0
+.end method
+
+.method public getTotal()I
+    .locals 1
+
+    .line 29
+    iget v0, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->total:I
+
+    return v0
+.end method
+
+.method public setCurrentPage(I)V
+    .locals 0
+
+    .line 49
+    iput p1, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->currentPage:I
+
+    return-void
+.end method
+
+.method public setData(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean$DataDTO;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 65
+    iput-object p1, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->data:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public setLastPage(I)V
+    .locals 0
+
+    .line 57
+    iput p1, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->lastPage:I
+
+    return-void
+.end method
+
+.method public setPerPage(I)V
+    .locals 0
+
+    .line 41
+    iput p1, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->perPage:I
+
+    return-void
+.end method
+
+.method public setTotal(I)V
+    .locals 0
+
+    .line 33
+    iput p1, p0, Lcom/lianhezhuli/hyfit/network/bean/PointsRecordBean;->total:I
+
+    return-void
+.end method
