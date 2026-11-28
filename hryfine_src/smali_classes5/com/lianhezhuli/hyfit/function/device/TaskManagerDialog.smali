@@ -732,9 +732,9 @@
 
     int-to-float v2, v2
 
-    const v3, -0xf0206    # #FFF0FDFA
+    const v3, -0xecb1b6    # #FF134E4A
 
-    const v4, -0x661923    # #FF99E6DD
+    const v4, -0xeb475a    # #FF14B8A6
 
     invoke-static {p0, v1}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
 
@@ -745,6 +745,10 @@
     move-result-object v1
 
     invoke-virtual {v0, v1}, Landroid/widget/Button;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    const v2, -0x330d10    # #FFCCF2F0
+
+    invoke-virtual {v0, v2}, Landroid/widget/Button;->setTextColor(I)V
 
     const/16 v1, 0x8
 
@@ -831,7 +835,7 @@
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v2, -0x9b8b75    # #FF64748B
+    const v2, -0x6b5c48    # #FF94A3B8
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -933,9 +937,9 @@
 
     invoke-virtual {v5, v7, v7, v7, v7}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    const/4 v13, -0x1
+    const v13, -0xe1d6c5    # #FF1E293B
 
-    const v14, -0x1d1710    # #FFE2E8F0
+    const v14, -0xccbeab    # #FF334155
 
     invoke-static {p0, v8}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
 
@@ -977,7 +981,7 @@
 
     invoke-virtual {v2, v8, v13}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    const v13, -0xf0e8d6    # #FF0F172A
+    const v13, -0x70504    # #FFF8FAFC
 
     invoke-virtual {v2, v13}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -1015,7 +1019,7 @@
 
     invoke-virtual {v2, v8, v10}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    const v10, -0xf08992    # #FF0F766E
+    const v10, -0xa31424    # #FF5CEBDC
 
     invoke-virtual {v2, v10}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -1037,7 +1041,7 @@
 
     invoke-virtual {v2, v8, v10}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    const v10, -0xb8a897    # #FF475569
+    const v10, -0x342a1f    # #FFCBD5E1
 
     invoke-virtual {v2, v10}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -1156,13 +1160,13 @@
 
     invoke-virtual {v6, v8, v9}, Landroid/widget/Button;->setTextSize(IF)V
 
-    const v8, -0x23d9d4    # #FFDC262C
+    const v8, -0x35a5b    # #FFFCA5A5
 
     invoke-virtual {v6, v8}, Landroid/widget/Button;->setTextColor(I)V
 
-    const v8, -0x10d0d    # #FFFEF2F2
+    const v8, -0xbaf5f6    # #FF450A0A
 
-    const v9, -0x123b3b    # #FFFEC4C5
+    const v9, -0x23d9da    # #FFDC2626
 
     const/4 v10, 0x1
 
@@ -1257,7 +1261,7 @@
 
     invoke-direct {v0, p0}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
-    const v2, -0xe0a07    # #FFF1F5F9
+    const v2, -0xf0e8d6    # #FF0F172A
 
     invoke-virtual {v0, v2}, Landroid/widget/ScrollView;->setBackgroundColor(I)V
 
@@ -1371,13 +1375,15 @@
 
     invoke-virtual {v4, v3, v3, v3, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    const v6, -0x1d1710    # #FFE2E8F0
+    const v6, -0xe1d6c5    # #FF1E293B
+
+    const v12, -0xccbeab    # #FF334155
 
     invoke-static {p0, v1}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
 
     move-result v11
 
-    invoke-static {v8, v6, v11, v5}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
+    invoke-static {v6, v12, v11, v5}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
 
     move-result-object v6
 
@@ -1406,9 +1412,9 @@
 
     invoke-virtual {v6, v1, v12}, Landroid/widget/EditText;->setTextSize(IF)V
 
-    const v12, -0x70504    # #FFF8FAFC
+    const v12, -0xf0e8d6    # #FF0F172A
 
-    const v13, -0x342a1f    # #FFCBD5E1
+    const v13, -0xccbeab    # #FF334155
 
     const/16 v7, 0x8
 
@@ -1423,6 +1429,14 @@
     move-result-object v12
 
     invoke-virtual {v6, v12}, Landroid/widget/EditText;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    const v12, -0x70504    # #FFF8FAFC
+
+    invoke-virtual {v6, v12}, Landroid/widget/EditText;->setTextColor(I)V
+
+    const v12, -0x6b5c48    # #FF94A3B8
+
+    invoke-virtual {v6, v12}, Landroid/widget/EditText;->setHintTextColor(I)V
 
     invoke-virtual {v6, v10, v10, v10, v10}, Landroid/widget/EditText;->setPadding(IIII)V
 
@@ -1457,15 +1471,23 @@
 
     invoke-virtual {v6, v12}, Landroid/widget/EditText;->setMinLines(I)V
 
-    const v12, -0x70504    # #FFF8FAFC
+    const v12, -0xf0e8d6    # #FF0F172A
 
-    const v13, -0x342a1f    # #FFCBD5E1
+    const v13, -0xccbeab    # #FF334155
 
     invoke-static {v12, v13, v11, v7}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
 
     move-result-object v12
 
     invoke-virtual {v6, v12}, Landroid/widget/EditText;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    const v12, -0x70504    # #FFF8FAFC
+
+    invoke-virtual {v6, v12}, Landroid/widget/EditText;->setTextColor(I)V
+
+    const v12, -0x6b5c48    # #FF94A3B8
+
+    invoke-virtual {v6, v12}, Landroid/widget/EditText;->setHintTextColor(I)V
 
     invoke-virtual {v6, v10, v10, v10, v10}, Landroid/widget/EditText;->setPadding(IIII)V
 
@@ -1504,13 +1526,13 @@
 
     invoke-virtual {v12, v13}, Landroid/widget/Button;->setAllCaps(Z)V
 
-    const v13, -0xf08992    # #FF0F766E
+    const v13, -0xa31424    # #FF5CEBDC
 
     invoke-virtual {v12, v13}, Landroid/widget/Button;->setTextColor(I)V
 
-    const v13, -0xf0206    # #FFF0FDFA
+    const v13, -0xecb1b6    # #FF134E4A
 
-    const v3, -0x661923    # #FF99E6DD
+    const v3, -0xeb475a    # #FF14B8A6
 
     invoke-static {v13, v3, v11, v7}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
 
@@ -1552,13 +1574,13 @@
 
     invoke-virtual {v3, v8}, Landroid/widget/Button;->setAllCaps(Z)V
 
-    const v8, -0xda7c15    # #FF2583EB
+    const v8, -0x6c3a03    # #FF93C5FD
 
     invoke-virtual {v3, v8}, Landroid/widget/Button;->setTextColor(I)V
 
-    const v8, -0x100701    # #FFEFF8FF
+    const v8, -0xe8daac    # #FF172554
 
-    const v12, -0x6b3204    # #FF94CDFC
+    const v12, -0xc47d0a    # #FF3B82F6
 
     invoke-static {v8, v12, v11, v7}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
 
@@ -1609,13 +1631,13 @@
 
     invoke-virtual {v3, v1, v6}, Landroid/widget/Button;->setTextSize(IF)V
 
-    const v6, -0xe2d7c8    # #FF1D2838
+    const v6, -0x70504    # #FFF8FAFC
 
     invoke-virtual {v3, v6}, Landroid/widget/Button;->setTextColor(I)V
 
-    const v6, -0x70504    # #FFF8FAFC
+    const v6, -0xf0e8d6    # #FF0F172A
 
-    const v12, -0x342a1f    # #FFCBD5E1
+    const v12, -0xccbeab    # #FF334155
 
     invoke-static {v6, v12, v11, v7}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
 
@@ -1824,7 +1846,7 @@
 
     invoke-virtual {v3, v1, v4}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    const v4, -0xf0e8d6    # #FF0F172A
+    const v4, -0x70504    # #FFF8FAFC
 
     invoke-virtual {v3, v4}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -1865,5 +1887,30 @@
 
     invoke-virtual {v1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
+    move-result-object v0
+
+    if-eqz v0, :cond_dlg
+
+    invoke-virtual {v0}, Landroid/app/AlertDialog;->getWindow()Landroid/view/Window;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_dlg
+
+    const v2, -0xf0e8d6    # #FF0F172A
+
+    const v3, -0xccbeab    # #FF334155
+
+    const/4 v4, 0x2
+
+    const/high16 v5, 0x41c00000    # 24.0f
+
+    invoke-static {v2, v3, v4, v5}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_dlg
     return-void
 .end method

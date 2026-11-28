@@ -1071,6 +1071,10 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/home/fragment/DataFragment;->mView:Landroid/view/View;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleDataView(Landroid/view/View;)V
+
     return-void
 .end method
 

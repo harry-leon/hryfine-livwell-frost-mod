@@ -1877,6 +1877,8 @@
 
     invoke-virtual {v0, v1}, Lpl/droidsonroids/gif/GifImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    invoke-static {p0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleMainBottomBar(Landroid/app/Activity;)V
+
     return-void
 .end method
 

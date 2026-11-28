@@ -414,3 +414,105 @@
     :goto_1
     return-void
 .end method
+
+
+.method public static styleDataView(Landroid/view/View;)V
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const v0, -0xf0e8d6    # #FF0F172A
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackgroundColor(I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    instance-of v1, p0, Landroid/view/ViewGroup;
+
+    if-eqz v1, :cond_1
+
+    check-cast p0, Landroid/view/ViewGroup;
+
+    invoke-static {v0, p0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleRelativeCards(Landroid/content/Context;Landroid/view/ViewGroup;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public static styleSportView(Landroid/view/View;)V
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const v0, -0xf0e8d6    # #FF0F172A
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackgroundColor(I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    instance-of v1, p0, Landroid/view/ViewGroup;
+
+    if-eqz v1, :cond_1
+
+    check-cast p0, Landroid/view/ViewGroup;
+
+    invoke-static {v0, p0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleRelativeCards(Landroid/content/Context;Landroid/view/ViewGroup;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public static styleMainBottomBar(Landroid/app/Activity;)V
+    .locals 3
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    const v1, -0xf0e8d6    # #FF0F172A
+
+    invoke-virtual {v0, v1}, Landroid/view/Window;->setStatusBarColor(I)V
+
+    :cond_1
+    const v0, 0x7f0a04eb
+
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/view/ViewGroup;
+
+    if-eqz v1, :cond_2
+
+    check-cast v0, Landroid/view/ViewGroup;
+
+    const v1, -0xe1d6c5    # #FF1E293B
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->setBackgroundColor(I)V
+
+    :cond_2
+    return-void
+.end method
