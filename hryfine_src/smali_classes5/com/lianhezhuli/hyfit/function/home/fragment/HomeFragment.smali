@@ -3896,6 +3896,10 @@
 
     iput-object v0, p0, Lcom/lianhezhuli/hyfit/function/home/fragment/HomeFragment;->banner2:Lcom/youth/banner/Banner;
 
+    iget-object v0, p0, Lcom/lianhezhuli/hyfit/function/home/fragment/HomeFragment;->mView:Landroid/view/View;
+
+    invoke-static {v0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleHomeView(Landroid/view/View;)V
+
     return-void
 .end method
 

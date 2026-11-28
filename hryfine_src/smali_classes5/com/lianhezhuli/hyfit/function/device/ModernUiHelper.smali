@@ -271,3 +271,146 @@
     :cond_1
     return-void
 .end method
+
+
+.method public static styleHomeView(Landroid/view/View;)V
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const v0, -0xf0e8d6    # #FF0F172A
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackgroundColor(I)V
+
+    return-void
+.end method
+
+.method public static styleMyView(Landroid/view/View;)V
+    .locals 4
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const v0, -0xf0e8d6    # #FF0F172A
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackgroundColor(I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const v1, 0x7f0a089e
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v2
+
+    instance-of v3, v2, Landroid/view/ViewGroup;
+
+    if-eqz v3, :cond_1
+
+    check-cast v2, Landroid/view/ViewGroup;
+
+    invoke-static {v0, v2}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->styleRelativeCards(Landroid/content/Context;Landroid/view/ViewGroup;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public static styleRelativeCards(Landroid/content/Context;Landroid/view/ViewGroup;)V
+    .locals 9
+
+    if-eqz p0, :cond_2
+
+    if-nez p1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    const/16 v0, 0xc
+
+    invoke-static {p0, v0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    const/4 v1, 0x1
+
+    invoke-static {p0, v1}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
+
+    move-result v1
+
+    const/16 v2, 0xa
+
+    invoke-static {p0, v2}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
+
+    move-result v2
+
+    const/4 v3, 0x4
+
+    invoke-static {p0, v3}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->dp(Landroid/content/Context;I)I
+
+    move-result v3
+
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    :goto_0
+    if-ge v5, v4, :cond_2
+
+    invoke-virtual {p1, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v6
+
+    instance-of v7, v6, Landroid/widget/RelativeLayout;
+
+    if-eqz v7, :cond_1
+
+    const v7, -0xe1d6c5    # #FF1E293B
+
+    const v8, -0xccbeab    # #FF334155
+
+    invoke-static {v7, v8, v1, v0}, Lcom/lianhezhuli/hyfit/function/device/ModernUiHelper;->createCard(IIIF)Landroid/graphics/drawable/GradientDrawable;
+
+    move-result-object v7
+
+    invoke-virtual {v6, v7}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v7
+
+    instance-of v8, v7, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v8, :cond_1
+
+    check-cast v7, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    invoke-virtual {v7, v2, v3, v2, v3}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
+
+    invoke-virtual {v6, v7}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    :cond_1
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    :goto_1
+    return-void
+.end method
